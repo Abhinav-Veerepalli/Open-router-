@@ -1,0 +1,361 @@
+prompt,label
+Communication request: Help me respond politely to a customer complaint. Focus on key points only.,simple
+Think step by step: I have 12 apples and eat 4. How many are left? Give a direct answer.,simple
+Context: Write a professional message for following up after a networking event. Focus on key points only.,medium
+"Developer request: design a class in Python to manage a task queue using clean, modular structure. Keep it concise.",medium
+Reason briefly: Build a scenario-based framework for cybersecurity incident response with incomplete information and cascading failures. Include one short example.,complex
+"Please help me phrase this: Draft a stakeholder update after a major outage covering root causes, mitigation timeline, and accountability commitments. Give a direct answer.",complex
+"Code support: parse a CSV file and compute summary statistics with pandas using clean, modular structure. Give a direct answer.",medium
+Communication request: What is a nice way to greet a new teammate? Prioritize practical guidance.,simple
+Fact-check: Analyze global semiconductor supply chains. Synthesize evidence and produce a nuanced executive briefing. Keep it concise.,complex
+"For reference, What is the boiling point of water in Celsius? Include one short example.",simple
+Context: Write a kind response to someone who shared good news. Prioritize practical guidance.,simple
+Fact-check: Compare the impact of social media algorithms on news consumption habits in developed vs developing regions. Focus on key points only.,medium
+Draft this: Prepare a difficult conversation script for addressing repeated underperformance with clear expectations and legal-safe wording. Return a structured response.,complex
+"Think step by step: Given that a small business needs to improve customer retention with limited staff, reason through the trade-offs and suggest the best approach. Prioritize practical guidance.",medium
+"Work this out: Given that an app has declining user engagement after a redesign, evaluate two strategies and justify one recommendation. Keep the tone natural.",medium
+"Implementation help: Implement a resumable ETL workflow with checkpointing, idempotency, and dead-letter handling for failed records. Prioritize practical guidance.",complex
+Coding task: Show a short code snippet to get current date in Python. Return a structured response.,simple
+Code support: Write minimal code to define a function with two parameters in JavaScript. Use clear language.,simple
+Draft this: Draft a clear and empathetic response for negotiating meeting times across time zones. Focus on key points only.,medium
+"Fact-check: Analyze healthcare workforce shortage drivers. Provide a structured analysis with assumptions, causal links, and policy implications. Keep the tone natural.",complex
+Code support: add unit tests for a function that transforms JSON payloads and explain time complexity. Keep the tone natural.,medium
+Coding task: Give me the simplest way to reverse a string in Python. Keep the tone natural.,simple
+Context: Write a polite email asking for a meeting tomorrow. Prioritize practical guidance.,simple
+"In brief, Analyze long-term labor market automation effects. Synthesize evidence and produce a nuanced executive briefing. Return a structured response.",complex
+"Work this out: Given that a small business needs to improve customer retention with limited staff, reason through the trade-offs and suggest the best approach. Keep the tone natural.",medium
+"For reference, Analyze cross-border data regulation frameworks. Synthesize evidence and produce a nuanced executive briefing. Use clear language.",complex
+"Draft this: Compose a leadership communication plan for announcing layoffs with transparency, empathy, and actionable support resources. Use clear language.",complex
+"Think step by step: Given that an app has declining user engagement after a redesign, reason through the trade-offs and suggest the best approach. Keep the tone natural.",medium
+"In brief, Summarize recent patterns linking cloud computing and startup cost structures. Use clear language.",medium
+Please help me phrase this: Help me phrase a concise message for asking a client for missing project requirements. Focus on key points only.,medium
+"Implementation help: design a class in Python to manage a task queue using clean, modular structure. Give a direct answer.",medium
+"In brief, What is the boiling point of water in Celsius? Keep the tone natural.",simple
+"In brief, Provide a concise overview of the relationship between 5G deployment and industrial automation. Return a structured response.",medium
+"For reference, Summarize recent patterns linking remote work and urban transportation patterns. Keep it concise.",medium
+Context: Create a board-level briefing narrative that explains a failed initiative and secures support for a corrective strategy. Return a structured response.,complex
+"Context: Write a nuanced response to a customer escalation involving billing errors, SLA breaches, and reputational risk. Return a structured response.",complex
+Quick check: Give me a quick answer: who wrote Pride and Prejudice. Use clear language.,simple
+Please help me phrase this: Draft a clear and empathetic response for requesting deadline extension from a professor. Give a direct answer.,medium
+"Context: Write a nuanced response to a customer escalation involving billing errors, SLA breaches, and reputational risk. Keep the tone natural.",complex
+"Communication request: Compose a leadership communication plan for announcing layoffs with transparency, empathy, and actionable support resources. Prioritize practical guidance.",complex
+Analyze this: Formulate a strategy to rebalance an investment portfolio during recession signals while controlling downside risk. Use clear language.,complex
+Fact-check: Give me a quick answer: what photosynthesis means. Prioritize practical guidance.,simple
+"Work this out: Propose a decision model for selecting suppliers under volatile prices, quality uncertainty, and geopolitical risk. Return a structured response.",complex
+Please help me phrase this: Draft a negotiation strategy memo for resolving a contract dispute between a vendor and enterprise client while preserving long-term partnership. Return a structured response.,complex
+"Analyze this: Construct a robust argument evaluating whether a city should invest in rail, bus rapid transit, or mixed mobility systems. Give a direct answer.",complex
+"Coding task: Develop a high-performance API caching solution with adaptive TTL, cache invalidation hooks, and concurrency-safe operations. Use clear language.",complex
+"For reference, Analyze healthcare workforce shortage drivers. Develop a framework that includes stakeholders, risks, and measurable outcomes. Include one short example.",complex
+Draft this: Help me phrase a concise message for explaining a technical issue to non-technical stakeholders. Include one short example.,medium
+Quick check: Compare the impact of remote work on urban transportation patterns in developed vs developing regions. Return a structured response.,medium
+"Developer request: Implement a scalable Python pipeline to process streaming events, detect anomalies in near real time, and persist enriched outputs. Prioritize practical guidance.",complex
+"Work this out: If one shirt costs $20, what is the cost of 4 shirts? Use clear language.",simple
+Draft this: Write a kind response to someone who shared good news. Keep the tone natural.,simple
+"For reference, Can you tell me the boiling point of water in Celsius? Give a direct answer.",simple
+Communication request: How can I introduce myself in a professional chat? Keep it concise.,simple
+"Draft this: Write a diplomatic multi-part response to a public criticism thread that addresses concerns, clarifies facts, and restores trust. Give a direct answer.",complex
+"Communication request: Draft a stakeholder update after a major outage covering root causes, mitigation timeline, and accountability commitments. Include one short example.",complex
+Draft this: Write a professional message for giving constructive feedback to a teammate. Include one short example.,medium
+"Developer request: Develop a high-performance API caching solution with adaptive TTL, cache invalidation hooks, and concurrency-safe operations. Keep it concise.",complex
+"For reference, Summarize recent patterns linking online education and learning accessibility. Prioritize practical guidance.",medium
+Implementation help: Give me the simplest way to define a function with two parameters in JavaScript. Give a direct answer.,simple
+"Developer request: refactor a nested loop into a more efficient approach using clean, modular structure. Keep the tone natural.",medium
+Context: Help me phrase a concise message for following up after a networking event. Keep it concise.,medium
+Reason briefly: A car uses 5 liters for 100 km. How much for 200 km? Prioritize practical guidance.,simple
+Context: Help me phrase a concise message for following up after a networking event. Use clear language.,medium
+Developer request: design a class in Python to manage a task queue and explain time complexity. Prioritize practical guidance.,medium
+"Fact-check: In one sentence, explain what DNA stands for. Keep the tone natural.",simple
+"Analyze this: Develop a multi-step reasoning plan to prioritize climate interventions under budget, political, and timeline constraints. Keep it concise.",complex
+"Fact-check: Analyze food security under climate volatility. Provide a structured analysis with assumptions, causal links, and policy implications. Prioritize practical guidance.",complex
+Please help me phrase this: Write a kind response to someone who shared good news. Keep the tone natural.,simple
+Quick check: Give me a quick answer: the currency used in Canada. Use clear language.,simple
+Communication request: Write a professional message for announcing a pricing change to existing customers. Keep the tone natural.,medium
+Code support: build a regex-based validator for email and phone input and include a short example input/output. Give a direct answer.,medium
+"Think step by step: Given that a small business needs to improve customer retention with limited staff, reason through the trade-offs and suggest the best approach. Keep the tone natural.",medium
+Think step by step: A rectangle has length 8 and width 3. What is its area? Use clear language.,simple
+Please help me phrase this: Help me phrase a concise message for declining a job offer while keeping a positive relationship. Keep the tone natural.,medium
+Context: Give me a short apology message for replying late. Use clear language.,simple
+Coding task: Give me the simplest way to reverse a string in Python. Return a structured response.,simple
+Reason briefly: A rectangle has length 8 and width 3. What is its area? Keep it concise.,simple
+Fact-check: Analyze climate adaptation financing models. Compare at least three regions and discuss trade-offs in detail. Keep the tone natural.,complex
+Implementation help: Give me the simplest way to write a for loop from 1 to 10 in Java. Focus on key points only.,simple
+Fact-check: What is the largest planet in our solar system? Keep the tone natural.,simple
+"Context: Draft a crisis communication sequence for social channels, press statements, and internal teams during a compliance incident. Keep it concise.",complex
+Developer request: add unit tests for a function that transforms JSON payloads and explain time complexity. Use clear language.,medium
+Context: What is a nice way to greet a new teammate? Keep the tone natural.,simple
+Coding task: How do I read a text file in Python? Use clear language.,simple
+"Communication request: Write a diplomatic multi-part response to a public criticism thread that addresses concerns, clarifies facts, and restores trust. Focus on key points only.",complex
+Reason briefly: Design a policy evaluation method to compare universal basic income pilots across regions with different demographics. Return a structured response.,complex
+"Work this out: Given that a store has rising demand but limited storage capacity, evaluate two strategies and justify one recommendation. Use clear language.",medium
+Communication request: Write a professional message for following up after a networking event. Return a structured response.,medium
+Communication request: Help me respond politely to a customer complaint. Return a structured response.,simple
+Communication request: Draft a clear and empathetic response for giving constructive feedback to a teammate. Keep it concise.,medium
+Coding task: Show a short code snippet to print hello world in C++. Keep it concise.,simple
+"In brief, What is how many continents there are? Keep the tone natural.",simple
+Implementation help: parse a CSV file and compute summary statistics with pandas and include a short example input/output. Keep it concise.,medium
+"Reason briefly: Develop a multi-step reasoning plan to prioritize climate interventions under budget, political, and timeline constraints. Prioritize practical guidance.",complex
+"Think step by step: Given that a nonprofit is deciding how to allocate donations across programs, evaluate two strategies and justify one recommendation. Return a structured response.",medium
+"In brief, Explain how remote work influences urban transportation patterns, with 3 key points. Keep the tone natural.",medium
+"Think step by step: Reason through merger integration options balancing culture, systems interoperability, and customer retention. Prioritize practical guidance.",complex
+"Think step by step: Given that a city wants to reduce traffic congestion without increasing taxes, reason through the trade-offs and suggest the best approach. Prioritize practical guidance.",medium
+"Reason briefly: If one shirt costs $20, what is the cost of 4 shirts? Keep it concise.",simple
+Context: Prepare a difficult conversation script for addressing repeated underperformance with clear expectations and legal-safe wording. Include one short example.,complex
+"In brief, What is the capital of Japan? Use clear language.",simple
+"In brief, Analyze global semiconductor supply chains. Develop a framework that includes stakeholders, risks, and measurable outcomes. Keep it concise.",complex
+Fact-check: Summarize recent patterns linking cloud computing and startup cost structures. Keep it concise.,medium
+Fact-check: What is the currency used in Canada? Prioritize practical guidance.,simple
+Draft this: Draft a quick message to reschedule a call. Include one short example.,simple
+"In brief, Compare the impact of inflation on consumer spending behavior in developed vs developing regions. Use clear language.",medium
+"For reference, Summarize recent patterns linking inflation and consumer spending behavior. Include one short example.",medium
+"Work this out: Given that a store has rising demand but limited storage capacity, analyze constraints and provide a step-by-step solution. Focus on key points only.",medium
+Coding task: How do I create a dictionary in Python? Give a direct answer.,simple
+"Quick check: In one sentence, explain the capital of Japan. Give a direct answer.",simple
+Developer request: Write minimal code to convert a string to lowercase in Python. Keep it concise.,simple
+Think step by step: Create a formal reasoning approach to resolve conflicting product roadmap priorities from four departments. Keep the tone natural.,complex
+Developer request: Write minimal code to reverse a string in Python. Return a structured response.,simple
+Implementation help: refactor a nested loop into a more efficient approach and explain time complexity. Keep it concise.,medium
+"In brief, Give me a quick answer: the currency used in Canada. Use clear language.",simple
+"In brief, Can you tell me the currency used in Canada? Keep it concise.",simple
+"Reason briefly: If a recipe needs 2 eggs per cake, how many eggs for 5 cakes? Prioritize practical guidance.",simple
+Communication request: Create two tone variants (formal and friendly) for declining a job offer while keeping a positive relationship. Prioritize practical guidance.,medium
+"Communication request: Write a nuanced response to a customer escalation involving billing errors, SLA breaches, and reputational risk. Use clear language.",complex
+Coding task: implement pagination logic for a REST API endpoint in Python and explain time complexity. Include one short example.,medium
+Work this out: A rectangle has length 8 and width 3. What is its area? Return a structured response.,simple
+Reason briefly: Design a policy evaluation method to compare universal basic income pilots across regions with different demographics. Keep it concise.,complex
+Draft this: Write a professional message for requesting deadline extension from a professor. Keep the tone natural.,medium
+"For reference, Can you tell me the boiling point of water in Celsius? Use clear language.",simple
+Fact-check: Provide a concise overview of the relationship between online education and learning accessibility. Return a structured response.,medium
+Think step by step: A car uses 5 liters for 100 km. How much for 200 km? Prioritize practical guidance.,simple
+"Draft this: Write a nuanced response to a customer escalation involving billing errors, SLA breaches, and reputational risk. Focus on key points only.",complex
+"Please help me phrase this: Compose a leadership communication plan for announcing layoffs with transparency, empathy, and actionable support resources. Keep it concise.",complex
+Draft this: Write a polite email asking for a meeting tomorrow. Keep it concise.,simple
+Context: Create a board-level briefing narrative that explains a failed initiative and secures support for a corrective strategy. Use clear language.,complex
+"Work this out: If a train travels 60 km in 1 hour, what is its speed? Keep the tone natural.",simple
+"Quick check: Analyze monetary policy transmission mechanisms. Develop a framework that includes stakeholders, risks, and measurable outcomes. Prioritize practical guidance.",complex
+"Fact-check: In one sentence, explain who wrote Pride and Prejudice. Prioritize practical guidance.",simple
+"Analyze this: Given that a city wants to reduce traffic congestion without increasing taxes, identify risks and propose a practical decision framework. Give a direct answer.",medium
+Quick check: Give me a quick answer: the largest planet in our solar system. Give a direct answer.,simple
+Quick check: Analyze climate adaptation financing models. Synthesize evidence and produce a nuanced executive briefing. Keep it concise.,complex
+Fact-check: Compare the impact of renewable energy on global adoption trends in developed vs developing regions. Return a structured response.,medium
+Fact-check: Compare the impact of social media algorithms on news consumption habits in developed vs developing regions. Use clear language.,medium
+Developer request: parse a CSV file and compute summary statistics with pandas and explain time complexity. Use clear language.,medium
+Code support: How do I create a dictionary in Python? Include one short example.,simple
+Context: Draft a clear and empathetic response for explaining a technical issue to non-technical stakeholders. Keep the tone natural.,medium
+"Context: Draft a stakeholder update after a major outage covering root causes, mitigation timeline, and accountability commitments. Keep it concise.",complex
+Please help me phrase this: Create two tone variants (formal and friendly) for addressing misunderstandings in a team chat. Prioritize practical guidance.,medium
+Developer request: How do I create a dictionary in Python? Focus on key points only.,simple
+"Draft this: Draft a crisis communication sequence for social channels, press statements, and internal teams during a compliance incident. Prioritize practical guidance.",complex
+"Analyze this: Construct a robust argument evaluating whether a city should invest in rail, bus rapid transit, or mixed mobility systems. Keep it concise.",complex
+Fact-check: What is the boiling point of water in Celsius? Give a direct answer.,simple
+"In brief, Analyze national cybersecurity resilience strategies. Develop a framework that includes stakeholders, risks, and measurable outcomes. Keep it concise.",complex
+"Think step by step: Given that a startup must choose between hiring now or outsourcing for 6 months, analyze constraints and provide a step-by-step solution. Include one short example.",medium
+"Draft this: Compose a leadership communication plan for announcing layoffs with transparency, empathy, and actionable support resources. Keep the tone natural.",complex
+Communication request: Draft a quick message to reschedule a call. Use clear language.,simple
+"Quick check: Analyze public transit decarbonization pathways. Develop a framework that includes stakeholders, risks, and measurable outcomes. Use clear language.",complex
+"Implementation help: Implement a scalable Python pipeline to process streaming events, detect anomalies in near real time, and persist enriched outputs. Include one short example.",complex
+"Draft this: Draft a stakeholder update after a major outage covering root causes, mitigation timeline, and accountability commitments. Return a structured response.",complex
+Communication request: Suggest a friendly way to say thank you to my manager. Keep the tone natural.,simple
+"Analyze this: Given that a city wants to reduce traffic congestion without increasing taxes, evaluate two strategies and justify one recommendation. Use clear language.",medium
+Draft this: Draft a quick message to reschedule a call. Give a direct answer.,simple
+"For reference, Can you tell me the largest planet in our solar system? Keep the tone natural.",simple
+Coding task: Give me the simplest way to print hello world in C++. Keep the tone natural.,simple
+"Analyze this: Given that a family is planning a vacation with a fixed budget and three destination options, evaluate two strategies and justify one recommendation. Use clear language.",medium
+Reason briefly: A shop gives 10% off a $50 item. What is the final price? Use clear language.,simple
+Fact-check: Give me a quick answer: the largest planet in our solar system. Give a direct answer.,simple
+Communication request: Help me respond politely to a customer complaint. Give a direct answer.,simple
+"Code support: Implement a resumable ETL workflow with checkpointing, idempotency, and dead-letter handling for failed records. Keep the tone natural.",complex
+"For reference, Summarize recent patterns linking online education and learning accessibility. Focus on key points only.",medium
+Draft this: What is a nice way to greet a new teammate? Include one short example.,simple
+Coding task: Show a short code snippet to sort a list in ascending order in Python. Give a direct answer.,simple
+"Coding task: implement pagination logic for a REST API endpoint in Python using clean, modular structure. Include one short example.",medium
+"Coding task: Implement a scalable Python pipeline to process streaming events, detect anomalies in near real time, and persist enriched outputs. Give a direct answer.",complex
+"Developer request: Design a production-ready FastAPI service for asynchronous document ingestion, vector indexing, and semantic retrieval with retries and observability. Prioritize practical guidance.",complex
+Implementation help: Create a feature store ingestion module that enforces schema evolution rules and supports point-in-time joins. Focus on key points only.,complex
+"For reference, Provide a concise overview of the relationship between 5G deployment and industrial automation. Prioritize practical guidance.",medium
+"Code support: Implement a scalable Python pipeline to process streaming events, detect anomalies in near real time, and persist enriched outputs. Give a direct answer.",complex
+"In brief, Provide a concise overview of the relationship between renewable energy and global adoption trends. Return a structured response.",medium
+Please help me phrase this: Help me write a casual birthday wish for a friend. Give a direct answer.,simple
+Quick check: Compare the impact of vaccination campaigns on public health outcomes in developed vs developing regions. Keep it concise.,medium
+"Code support: Develop a high-performance API caching solution with adaptive TTL, cache invalidation hooks, and concurrency-safe operations. Return a structured response.",complex
+"Fact-check: In one sentence, explain the tallest mountain in the world. Keep the tone natural.",simple
+Implementation help: Show a short code snippet to read a text file in Python. Focus on key points only.,simple
+"For reference, Analyze long-term labor market automation effects. Compare at least three regions and discuss trade-offs in detail. Focus on key points only.",complex
+"Work this out: Given that a startup must choose between hiring now or outsourcing for 6 months, analyze constraints and provide a step-by-step solution. Give a direct answer.",medium
+Work this out: What is 15% of 200? Use clear language.,simple
+Please help me phrase this: Help me phrase a concise message for asking a client for missing project requirements. Give a direct answer.,medium
+Please help me phrase this: What is a nice way to greet a new teammate? Prioritize practical guidance.,simple
+"In brief, Provide a concise overview of the relationship between cloud computing and startup cost structures. Give a direct answer.",medium
+Quick check: Summarize recent patterns linking online education and learning accessibility. Use clear language.,medium
+Please help me phrase this: Give me a short apology message for replying late. Focus on key points only.,simple
+"Code support: design a class in Python to manage a task queue using clean, modular structure. Prioritize practical guidance.",medium
+Please help me phrase this: Help me write a casual birthday wish for a friend. Return a structured response.,simple
+"Code support: Create a modular ML training framework with config-driven experiments, cross-validation, model registry integration, and reproducibility guarantees. Use clear language.",complex
+Draft this: Develop a cross-cultural communication guide for handling tense negotiations in a multinational project context. Include one short example.,complex
+"Analyze this: Construct a robust argument evaluating whether a city should invest in rail, bus rapid transit, or mixed mobility systems. Include one short example.",complex
+Draft this: Draft a quick message to reschedule a call. Use clear language.,simple
+"For reference, Analyze long-term labor market automation effects. Synthesize evidence and produce a nuanced executive briefing. Give a direct answer.",complex
+"For reference, Summarize recent patterns linking 5G deployment and industrial automation. Focus on key points only.",medium
+Implementation help: Show a short code snippet to convert a string to lowercase in Python. Give a direct answer.,simple
+Developer request: Show a short code snippet to check if a number is even in JavaScript. Include one short example.,simple
+"For reference, Compare the impact of remote work on urban transportation patterns in developed vs developing regions. Return a structured response.",medium
+Reason briefly: What is 15% of 200? Give a direct answer.,simple
+Please help me phrase this: Write a kind response to someone who shared good news. Use clear language.,simple
+"In brief, Analyze global semiconductor supply chains. Provide a structured analysis with assumptions, causal links, and policy implications. Focus on key points only.",complex
+Code support: refactor a nested loop into a more efficient approach and explain time complexity. Use clear language.,medium
+"In brief, Analyze national cybersecurity resilience strategies. Develop a framework that includes stakeholders, risks, and measurable outcomes. Give a direct answer.",complex
+Analyze this: Develop a constraint-based approach for school scheduling with teacher availability and classroom capacity conflicts. Return a structured response.,complex
+"Think step by step: Given that a manager must prioritize 8 tasks with tight deadlines, analyze constraints and provide a step-by-step solution. Include one short example.",medium
+Draft this: Draft a quick message to reschedule a call. Prioritize practical guidance.,simple
+Coding task: Write minimal code to convert a string to lowercase in Python. Keep it concise.,simple
+Context: Help me phrase a concise message for addressing misunderstandings in a team chat. Focus on key points only.,medium
+Reason briefly: Design a policy evaluation method to compare universal basic income pilots across regions with different demographics. Use clear language.,complex
+Context: What is a nice way to greet a new teammate? Include one short example.,simple
+Draft this: Suggest a friendly way to say thank you to my manager. Keep the tone natural.,simple
+Quick check: Give me a quick answer: the boiling point of water in Celsius. Use clear language.,simple
+Communication request: Help me write a casual birthday wish for a friend. Return a structured response.,simple
+Coding task: parse a CSV file and compute summary statistics with pandas and explain time complexity. Prioritize practical guidance.,medium
+Work this out: A car uses 5 liters for 100 km. How much for 200 km? Give a direct answer.,simple
+"Coding task: add unit tests for a function that transforms JSON payloads using clean, modular structure. Give a direct answer.",medium
+"Think step by step: Given that a store has rising demand but limited storage capacity, analyze constraints and provide a step-by-step solution. Prioritize practical guidance.",medium
+Context: Create two tone variants (formal and friendly) for following up after a networking event. Give a direct answer.,medium
+"Analyze this: Given that a family is planning a vacation with a fixed budget and three destination options, evaluate two strategies and justify one recommendation. Focus on key points only.",medium
+Context: Create two tone variants (formal and friendly) for announcing a pricing change to existing customers. Include one short example.,medium
+Communication request: Create a board-level briefing narrative that explains a failed initiative and secures support for a corrective strategy. Give a direct answer.,complex
+"Reason briefly: Reason through merger integration options balancing culture, systems interoperability, and customer retention. Return a structured response.",complex
+"Fact-check: Analyze climate adaptation financing models. Provide a structured analysis with assumptions, causal links, and policy implications. Use clear language.",complex
+Please help me phrase this: Create a conflict mediation dialogue between two senior team members with opposing priorities and high organizational impact. Include one short example.,complex
+"Think step by step: Given that a startup must choose between hiring now or outsourcing for 6 months, reason through the trade-offs and suggest the best approach. Keep it concise.",medium
+"Think step by step: Construct a robust argument evaluating whether a city should invest in rail, bus rapid transit, or mixed mobility systems. Keep it concise.",complex
+"Developer request: Implement a scalable Python pipeline to process streaming events, detect anomalies in near real time, and persist enriched outputs. Return a structured response.",complex
+"In brief, Analyze national cybersecurity resilience strategies. Develop a framework that includes stakeholders, risks, and measurable outcomes. Use clear language.",complex
+"Work this out: Propose a decision model for selecting suppliers under volatile prices, quality uncertainty, and geopolitical risk. Focus on key points only.",complex
+Coding task: Write minimal code to convert a string to lowercase in Python. Give a direct answer.,simple
+"Reason briefly: Given that a small business needs to improve customer retention with limited staff, evaluate two strategies and justify one recommendation. Focus on key points only.",medium
+Work this out: Formulate a strategy to rebalance an investment portfolio during recession signals while controlling downside risk. Give a direct answer.,complex
+"In brief, Explain how 5G deployment influences industrial automation, with 3 key points. Use clear language.",medium
+"Context: Write a nuanced response to a customer escalation involving billing errors, SLA breaches, and reputational risk. Prioritize practical guidance.",complex
+Coding task: write SQL to return top 5 products by monthly sales and include a short example input/output. Keep it concise.,medium
+Draft this: Create two tone variants (formal and friendly) for explaining a technical issue to non-technical stakeholders. Prioritize practical guidance.,medium
+Fact-check: Provide a concise overview of the relationship between social media algorithms and news consumption habits. Return a structured response.,medium
+Analyze this: Build a scenario-based framework for cybersecurity incident response with incomplete information and cascading failures. Keep it concise.,complex
+"Work this out: Construct a robust argument evaluating whether a city should invest in rail, bus rapid transit, or mixed mobility systems. Focus on key points only.",complex
+"Quick check: In one sentence, explain what DNA stands for. Return a structured response.",simple
+Developer request: build a regex-based validator for email and phone input with clear comments and edge-case handling. Prioritize practical guidance.,medium
+"Fact-check: Analyze urban housing affordability dynamics. Provide a structured analysis with assumptions, causal links, and policy implications. Give a direct answer.",complex
+Coding task: Show a short code snippet to define a function with two parameters in JavaScript. Give a direct answer.,simple
+"Developer request: Design a production-ready FastAPI service for asynchronous document ingestion, vector indexing, and semantic retrieval with retries and observability. Include one short example.",complex
+"Implementation help: Implement a scalable Python pipeline to process streaming events, detect anomalies in near real time, and persist enriched outputs. Use clear language.",complex
+"Reason briefly: If x + 5 = 12, what is x? Keep it concise.",simple
+Work this out: I have 12 apples and eat 4. How many are left? Include one short example.,simple
+Reason briefly: What is 15% of 200? Include one short example.,simple
+Quick check: Summarize recent patterns linking vaccination campaigns and public health outcomes. Focus on key points only.,medium
+"Implementation help: Implement a resumable ETL workflow with checkpointing, idempotency, and dead-letter handling for failed records. Return a structured response.",complex
+"In brief, Analyze urban housing affordability dynamics. Provide a structured analysis with assumptions, causal links, and policy implications. Keep the tone natural.",complex
+Coding task: Show a short code snippet to sort a list in ascending order in Python. Keep the tone natural.,simple
+Think step by step: What is 15% of 200? Give a direct answer.,simple
+"Developer request: Design an authorization subsystem with role- and attribute-based checks, audit logs, and policy simulation tools. Return a structured response.",complex
+Please help me phrase this: Give me a short apology message for replying late. Include one short example.,simple
+"Quick check: Analyze cross-border data regulation frameworks. Develop a framework that includes stakeholders, risks, and measurable outcomes. Keep the tone natural.",complex
+"Implementation help: Design a production-ready FastAPI service for asynchronous document ingestion, vector indexing, and semantic retrieval with retries and observability. Prioritize practical guidance.",complex
+"Quick check: In one sentence, explain how many continents there are. Return a structured response.",simple
+Coding task: implement pagination logic for a REST API endpoint in Python and include a short example input/output. Keep it concise.,medium
+Fact-check: Analyze climate adaptation financing models. Synthesize evidence and produce a nuanced executive briefing. Prioritize practical guidance.,complex
+Context: Write a professional message for explaining a technical issue to non-technical stakeholders. Focus on key points only.,medium
+Think step by step: A shop gives 10% off a $50 item. What is the final price? Keep the tone natural.,simple
+Code support: Give me the simplest way to read a text file in Python. Include one short example.,simple
+"Work this out: Propose a decision model for selecting suppliers under volatile prices, quality uncertainty, and geopolitical risk. Give a direct answer.",complex
+Code support: build a regex-based validator for email and phone input and include a short example input/output. Focus on key points only.,medium
+"Think step by step: Propose a decision model for selecting suppliers under volatile prices, quality uncertainty, and geopolitical risk. Use clear language.",complex
+Work this out: Develop a constraint-based approach for school scheduling with teacher availability and classroom capacity conflicts. Give a direct answer.,complex
+Developer request: How do I create a dictionary in Python? Keep it concise.,simple
+Code support: add unit tests for a function that transforms JSON payloads with clear comments and edge-case handling. Give a direct answer.,medium
+"Developer request: Build a distributed task orchestration component with retries, backoff, rate limits, and workload prioritization. Return a structured response.",complex
+"Analyze this: Given that a store has rising demand but limited storage capacity, analyze constraints and provide a step-by-step solution. Give a direct answer.",medium
+Developer request: Give me the simplest way to create a dictionary in Python. Keep the tone natural.,simple
+"Analyze this: If a recipe needs 2 eggs per cake, how many eggs for 5 cakes? Focus on key points only.",simple
+"Analyze this: Given that a startup must choose between hiring now or outsourcing for 6 months, evaluate two strategies and justify one recommendation. Keep the tone natural.",medium
+Implementation help: How do I convert a string to lowercase in Python? Include one short example.,simple
+"For reference, Summarize recent patterns linking inflation and consumer spending behavior. Focus on key points only.",medium
+Quick check: Compare the impact of 5G deployment on industrial automation in developed vs developing regions. Return a structured response.,medium
+Code support: write SQL to return top 5 products by monthly sales and include a short example input/output. Prioritize practical guidance.,medium
+Reason briefly: A shop gives 10% off a $50 item. What is the final price? Prioritize practical guidance.,simple
+"Analyze this: Given that a small business needs to improve customer retention with limited staff, identify risks and propose a practical decision framework. Keep it concise.",medium
+"Analyze this: If one shirt costs $20, what is the cost of 4 shirts? Focus on key points only.",simple
+"Think step by step: Given that a city wants to reduce traffic congestion without increasing taxes, evaluate two strategies and justify one recommendation. Use clear language.",medium
+"Fact-check: In one sentence, explain what DNA stands for. Prioritize practical guidance.",simple
+"Work this out: Given that a nonprofit is deciding how to allocate donations across programs, analyze constraints and provide a step-by-step solution. Focus on key points only.",medium
+Code support: implement pagination logic for a REST API endpoint in Python and include a short example input/output. Prioritize practical guidance.,medium
+Implementation help: build a Python function that groups a list of dicts by a key with clear comments and edge-case handling. Prioritize practical guidance.,medium
+Fact-check: Provide a concise overview of the relationship between social media algorithms and news consumption habits. Include one short example.,medium
+Implementation help: implement pagination logic for a REST API endpoint in Python with clear comments and edge-case handling. Give a direct answer.,medium
+"Code support: add unit tests for a function that transforms JSON payloads using clean, modular structure. Focus on key points only.",medium
+Implementation help: How do I create a dictionary in Python? Use clear language.,simple
+Quick check: Analyze food security under climate volatility. Compare at least three regions and discuss trade-offs in detail. Focus on key points only.,complex
+"Quick check: Analyze national cybersecurity resilience strategies. Develop a framework that includes stakeholders, risks, and measurable outcomes. Include one short example.",complex
+Think step by step: Build a scenario-based framework for cybersecurity incident response with incomplete information and cascading failures. Focus on key points only.,complex
+Communication request: Create two tone variants (formal and friendly) for addressing misunderstandings in a team chat. Return a structured response.,medium
+"For reference, Compare the impact of social media algorithms on news consumption habits in developed vs developing regions. Keep it concise.",medium
+"Fact-check: In one sentence, explain the year the first iPhone was released. Include one short example.",simple
+Developer request: How do I read a text file in Python? Keep it concise.,simple
+Fact-check: Analyze national cybersecurity resilience strategies. Synthesize evidence and produce a nuanced executive briefing. Include one short example.,complex
+Reason briefly: I have 12 apples and eat 4. How many are left? Give a direct answer.,simple
+"Reason briefly: Given that a startup must choose between hiring now or outsourcing for 6 months, identify risks and propose a practical decision framework. Prioritize practical guidance.",medium
+Think step by step: A shop gives 10% off a $50 item. What is the final price? Return a structured response.,simple
+"Developer request: Develop a high-performance API caching solution with adaptive TTL, cache invalidation hooks, and concurrency-safe operations. Focus on key points only.",complex
+Reason briefly: A car uses 5 liters for 100 km. How much for 200 km? Include one short example.,simple
+Communication request: Prepare a difficult conversation script for addressing repeated underperformance with clear expectations and legal-safe wording. Use clear language.,complex
+"For reference, Analyze food security under climate volatility. Synthesize evidence and produce a nuanced executive briefing. Give a direct answer.",complex
+"For reference, Analyze urban housing affordability dynamics. Develop a framework that includes stakeholders, risks, and measurable outcomes. Use clear language.",complex
+"Work this out: Given that a small business needs to improve customer retention with limited staff, analyze constraints and provide a step-by-step solution. Include one short example.",medium
+Context: What is a nice way to greet a new teammate? Focus on key points only.,simple
+"Work this out: Develop a multi-step reasoning plan to prioritize climate interventions under budget, political, and timeline constraints. Give a direct answer.",complex
+Draft this: Create two tone variants (formal and friendly) for announcing a pricing change to existing customers. Focus on key points only.,medium
+"For reference, Can you tell me the largest planet in our solar system? Prioritize practical guidance.",simple
+"Reason briefly: Reason through merger integration options balancing culture, systems interoperability, and customer retention. Give a direct answer.",complex
+Think step by step: Design an optimization strategy for allocating hospital staff across shifts with uncertain demand and fairness constraints. Focus on key points only.,complex
+"Coding task: Create a modular ML training framework with config-driven experiments, cross-validation, model registry integration, and reproducibility guarantees. Give a direct answer.",complex
+Developer request: implement pagination logic for a REST API endpoint in Python and explain time complexity. Keep it concise.,medium
+Draft this: Draft a negotiation strategy memo for resolving a contract dispute between a vendor and enterprise client while preserving long-term partnership. Give a direct answer.,complex
+"Code support: Build a distributed task orchestration component with retries, backoff, rate limits, and workload prioritization. Give a direct answer.",complex
+Implementation help: Create a feature store ingestion module that enforces schema evolution rules and supports point-in-time joins. Give a direct answer.,complex
+Think step by step: A shop gives 10% off a $50 item. What is the final price? Use clear language.,simple
+"Work this out: If x + 5 = 12, what is x? Use clear language.",simple
+"Quick check: Explain how tourism policy influences local economies, with 3 key points. Return a structured response.",medium
+Coding task: parse a CSV file and compute summary statistics with pandas and include a short example input/output. Give a direct answer.,medium
+"In brief, In one sentence, explain the capital of Japan. Include one short example.",simple
+"In brief, What is who wrote Pride and Prejudice? Use clear language.",simple
+Please help me phrase this: Create two tone variants (formal and friendly) for responding to a delayed delivery complaint. Return a structured response.,medium
+Communication request: Write a professional message for following up after a networking event. Keep the tone natural.,medium
+"Work this out: Given that an app has declining user engagement after a redesign, identify risks and propose a practical decision framework. Use clear language.",medium
+Think step by step: What is 15% of 200? Include one short example.,simple
+"In brief, Analyze cross-border data regulation frameworks. Compare at least three regions and discuss trade-offs in detail. Prioritize practical guidance.",complex
+Developer request: build a regex-based validator for email and phone input with clear comments and edge-case handling. Use clear language.,medium
+Fact-check: What is the tallest mountain in the world? Include one short example.,simple
+Implementation help: Create a feature store ingestion module that enforces schema evolution rules and supports point-in-time joins. Return a structured response.,complex
+"Fact-check: Explain how tourism policy influences local economies, with 3 key points. Focus on key points only.",medium
+"Work this out: Given that an app has declining user engagement after a redesign, analyze constraints and provide a step-by-step solution. Prioritize practical guidance.",medium
+"Implementation help: Write an end-to-end test strategy for a microservice architecture including contract tests, fault injection, and rollout safety checks. Keep the tone natural.",complex
+Please help me phrase this: Draft a clear and empathetic response for explaining a technical issue to non-technical stakeholders. Include one short example.,medium
+"Quick check: Analyze public transit decarbonization pathways. Provide a structured analysis with assumptions, causal links, and policy implications. Focus on key points only.",complex
+"Think step by step: If a train travels 60 km in 1 hour, what is its speed? Keep the tone natural.",simple
+Please help me phrase this: Help me phrase a concise message for following up after a networking event. Focus on key points only.,medium
+Developer request: Give me the simplest way to check if a number is even in JavaScript. Keep the tone natural.,simple
+"Analyze this: Given that a nonprofit is deciding how to allocate donations across programs, identify risks and propose a practical decision framework. Give a direct answer.",medium
+Communication request: Create a conflict mediation dialogue between two senior team members with opposing priorities and high organizational impact. Use clear language.,complex
+"Work this out: Given that a nonprofit is deciding how to allocate donations across programs, evaluate two strategies and justify one recommendation. Focus on key points only.",medium
+"Implementation help: Implement a scalable Python pipeline to process streaming events, detect anomalies in near real time, and persist enriched outputs. Keep the tone natural.",complex
+Code support: Create a feature store ingestion module that enforces schema evolution rules and supports point-in-time joins. Give a direct answer.,complex
+"Implementation help: Create a modular ML training framework with config-driven experiments, cross-validation, model registry integration, and reproducibility guarantees. Prioritize practical guidance.",complex
+"Think step by step: Develop a multi-step reasoning plan to prioritize climate interventions under budget, political, and timeline constraints. Keep the tone natural.",complex
+"Communication request: Write a nuanced response to a customer escalation involving billing errors, SLA breaches, and reputational risk. Give a direct answer.",complex
+Draft this: Help me phrase a concise message for giving constructive feedback to a teammate. Focus on key points only.,medium
+Analyze this: Design a policy evaluation method to compare universal basic income pilots across regions with different demographics. Focus on key points only.,complex
+"Think step by step: Develop a multi-step reasoning plan to prioritize climate interventions under budget, political, and timeline constraints. Keep it concise.",complex
+Communication request: Help me phrase a concise message for asking a client for missing project requirements. Return a structured response.,medium
+"In brief, Analyze public transit decarbonization pathways. Synthesize evidence and produce a nuanced executive briefing. Prioritize practical guidance.",complex
+"Coding task: Implement a resumable ETL workflow with checkpointing, idempotency, and dead-letter handling for failed records. Prioritize practical guidance.",complex
+Please help me phrase this: Give me a short apology message for replying late. Give a direct answer.,simple
+"Work this out: If today is Monday, what day will it be in 3 days? Include one short example.",simple
+Context: Create a board-level briefing narrative that explains a failed initiative and secures support for a corrective strategy. Keep the tone natural.,complex
+Code support: Give me the simplest way to sort a list in ascending order in Python. Prioritize practical guidance.,simple
+"Coding task: Implement a resumable ETL workflow with checkpointing, idempotency, and dead-letter handling for failed records. Keep the tone natural.",complex

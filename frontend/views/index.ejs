@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Router</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h3>📂 Models</h3>
+
+        <div class="folder btn simple-btn" onclick="toggle('simple')">Simple</div>
+        <div id="simple" class="subfolder"></div>
+
+        <div class="folder btn medium-btn" onclick="toggle('medium')">Medium</div>
+        <div id="medium" class="subfolder"></div>
+
+        <div class="folder btn complex-btn" onclick="toggle('complex')">Complex</div>
+        <div id="complex" class="subfolder"></div>
+    </div>
+<div class="container">
+
+    <h1>⚡ AI LLM Router</h1>
+    <p class="subtitle">Smart Model Routing for Cost, Speed & Quality</p>
+
+    <!-- Input -->
+    <form action="/route" method="POST" class="input-form">
+        <input type="text" name="prompt" placeholder="Ask anything..." required />
+        <button type="submit">Route</button>
+    </form>
+
+    <% if (result) { %>
+
+    <!-- Cards -->
+    <div class="cards">
+        <div class="card glass">
+            <h3>Model</h3>
+            <p><%= result.selected_model %></p>
+        </div>
+
+        <div class="card glass">
+            <h3>Complexity</h3>
+            <p class="<%= result.predicted_complexity %>">
+                <%= result.predicted_complexity %>
+            </p>
+        </div>
+
+        <div class="card glass">
+            <h3>Cost</h3>
+            <p>$<%= result.estimated_cost %></p>
+        </div>
+    </div>
+
+    <!-- Insight -->
+    <div class="insight glass">
+        Optimized routing reduces unnecessary compute cost and latency.
+    </div>
+
+    <!-- Response -->
+    <div class="response glass">
+        <h3>Response</h3>
+        <pre id="typing-text"><%= result.llm_response %></pre>
+    </div>
+
+    <% } %>
+
+    <!-- Info Section -->
+    <div class="info-section">
+        <h2>How It Works</h2>
+        <p>
+            The system analyzes prompt complexity using ML, then dynamically selects
+            an optimal response strategy to balance cost, latency, and quality.
+        </p>
+
+        <h2>Why It Matters</h2>
+        <p>
+            Instead of sending every query to expensive models, this system intelligently
+            routes requests—reducing cost while maintaining performance.
+        </p>
+    </div>
+
+</div>
+
+<script src="/script.js"></script>
+
+</body>
+</html>

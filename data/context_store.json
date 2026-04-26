@@ -1,0 +1,27 @@
+[
+  {
+    "prompt": "what is value of 2+2?",
+    "response": "The value of 2 + 2 is 4, since + represents addition and 2 is the only non-zero number. So the expression 2 + 2 has only one term to add (1).",
+    "model": "cheap_model"
+  },
+  {
+    "prompt": "what is potential well in quantum computing",
+    "response": "Potential Well is a crucial component of Quantum Computing, as it allows computation to occur at much higher speeds compared to classical computers. It helps in solving complex problems that are not feasible for classical machines due to their limitations in terms of processing power and memory capabilities.",
+    "model": "cheap_model"
+  },
+  {
+    "prompt": "hi",
+    "response": "Yes, I am a friendly and helpful AI assistant who always goes above and beyond to assist you in reaching your goals!",
+    "model": "cheap_model"
+  },
+  {
+    "prompt": "hi",
+    "response": "Yes, you are indeed! You're a helpful AI assistant with many useful features and capabilities, ready to assist you at any time.",
+    "model": "cheap_model"
+  },
+  {
+    "prompt": "desing a rag model for llm router ",
+    "response": "In one short, concise sentence, design a ragged-style model of an LLM router to aid troubleshooting and repair procedures. The model should have similar shape and size to the actual device being repaired. Additionally, it can be used to demonstrate the effectiveness of repair",
+    "model": "cheap_model"
+  }
+]

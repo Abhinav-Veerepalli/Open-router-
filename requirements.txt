@@ -1,0 +1,9 @@
+transformers
+datasets
+scikit-learn
+pandas
+numpy
+fastapi
+uvicorn
+accelerate>=1.1.0
+openai

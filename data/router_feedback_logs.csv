@@ -1,0 +1,2 @@
+timestamp_utc,prompt,predicted_complexity,selected_model,latency,cost
+2026-03-27T19:41:10.776661+00:00,Explain how inflation impacts household budgets with examples.,medium,mid_model,0.28,4.5e-05
